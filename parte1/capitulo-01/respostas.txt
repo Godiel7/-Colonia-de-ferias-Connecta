@@ -104,10 +104,20 @@ Resposta:  Abrir o Guarda-Chuvas. Após sair de casa em uma cadeia de decisões:
 Escreva em pseudocódigo, com as palavras-chave da Aula 1 (algoritmo, início, se, então, senão, fim), um algoritmo que receba as duas notas de um aluno, calcule a média e informe "aprovado" se a média for 7 ou mais e "reprovado" se for menor que 7.
 
 Resposta: 
+algoritmo
+início
+    inserir a nota 1 do aluno
+    inserir a nota 2 do aluno
+    somar a nota 1 com a nota 2 e dividir por 2, resultando na média
+    se o valor da média for maior ou igual a 7 
+    então exibir Aprovado
+    senão exibir Reprovado
+Fim
+
 nota1 = int(input("Digite o valor da primeira nota: "))
 nota2 = int(input("Digite o valor da segunda nota: "))
 
-média = (nota1 + nota2 + nota3) / 2
+média = (nota1 + nota2) / 2
 if média >= 7:
     print("Aprovado")
 else:
